@@ -1,0 +1,6 @@
+demucs
+torch
+torchaudio
+soundfile
+numpy
+noisereduce
